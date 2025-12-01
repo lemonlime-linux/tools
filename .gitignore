@@ -1,0 +1,22 @@
+# Ignore compiled tools (if any)
+*.out
+*.o
+*.so
+*.exe
+*.dll
+
+# Log and output files
+*.log
+*.tmp
+/build/
+output/
+
+# Python/Perl/Ruby temp files (if used)
+__pycache__/
+*.pyc
+*.pyo
+
+# General editor/OS junk
+.DS_Store
+Thumbs.db
+*~
