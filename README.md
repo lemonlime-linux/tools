@@ -10,6 +10,10 @@ This repository includes automation, build helpers, and workflow scripts that po
 
 Have a script or tool that can help the community? Open an issue or pull request!
 
+## Project Roadmap
+
+See the [Lemonlime Linux v0.1 Roadmap](https://github.com/lemonlime-linux/docs/issues/1) for high-level goals, milestones, and progress across all repositories.
+
 ## License
 
 [GNU GPL-3.0](LICENSE)
